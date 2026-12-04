@@ -73,7 +73,7 @@ server.on("error", (error) => {
   throw error;
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, "0.0.0.0", () => {
   console.log(`Portfolio running at http://localhost:${PORT}`);
   console.log("Press Ctrl+C to stop.");
 });
